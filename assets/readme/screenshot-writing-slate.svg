@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="850" viewBox="0 0 1180 850" role="img" aria-label="Document Context Extractor soft slate writing screenshot">
+  <rect width="1180" height="850" rx="10" fill="#f6f8fb"/>
+  <rect x="28" y="28" width="1124" height="110" rx="14" fill="#ffffff" stroke="#dce3eb"/>
+  <text x="56" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700" fill="#15202b">Document Context Extractor</text>
+  <text x="56" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#5b6b7c">Find recurring motifs, places, tags, and phrases in a large manuscript.</text>
+  <rect x="836" y="52" width="160" height="28" fill="#f9fafc" stroke="#dce3eb"/>
+  <text x="846" y="71" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#15202b">Soft Slate</text>
+  <rect x="1010" y="52" width="112" height="28" fill="#f9fafc" stroke="#dce3eb"/>
+  <text x="1020" y="71" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#15202b">English</text>
+
+  <rect x="28" y="156" width="1124" height="74" rx="14" fill="#ffffff" stroke="#dce3eb"/>
+  <text x="56" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b">Source file</text>
+  <rect x="142" y="178" width="838" height="34" fill="#f9fafc" stroke="#cbd5e1"/>
+  <text x="154" y="200" font-family="Cascadia Mono, Consolas, monospace" font-size="13" fill="#15202b">C:\Manuscripts\Novel_Draft_Complete.docx</text>
+  <rect x="996" y="174" width="128" height="42" fill="#f1f5f9" stroke="#dce3eb"/>
+  <text x="1038" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b" text-anchor="middle">Browse</text>
+
+  <rect x="28" y="248" width="1124" height="270" rx="14" fill="#ffffff" stroke="#dce3eb"/>
+  <text x="56" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b">Keyword(s), regex supported</text>
+  <rect x="56" y="304" width="1068" height="34" fill="#f9fafc" stroke="#dce3eb"/>
+  <text x="68" y="326" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b">#harbor|silver gate|chapter seed</text>
+
+  <text x="56" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b">Smart context</text>
+  <text x="330" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b">Case sensitive</text>
+  <text x="604" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b">Min words</text>
+  <text x="878" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b">Max words</text>
+  <rect x="56" y="392" width="250" height="32" fill="#f9fafc" stroke="#cbd5e1"/>
+  <rect x="330" y="392" width="250" height="32" fill="#f9fafc" stroke="#cbd5e1"/>
+  <rect x="604" y="392" width="250" height="32" fill="#f9fafc" stroke="#cbd5e1"/>
+  <rect x="878" y="392" width="246" height="32" fill="#f9fafc" stroke="#cbd5e1"/>
+  <text x="66" y="413" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#15202b">On (stop at blank/#)</text>
+  <text x="340" y="413" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#15202b">No</text>
+  <text x="614" y="413" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#15202b">8</text>
+  <text x="888" y="413" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#15202b">220</text>
+
+  <text x="56" y="454" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b">Ignore length</text>
+  <text x="330" y="454" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b">Highlight matches</text>
+  <text x="604" y="454" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b">Export format</text>
+  <rect x="56" y="468" width="250" height="32" fill="#f9fafc" stroke="#cbd5e1"/>
+  <rect x="330" y="468" width="250" height="32" fill="#f9fafc" stroke="#cbd5e1"/>
+  <rect x="604" y="468" width="250" height="32" fill="#f9fafc" stroke="#cbd5e1"/>
+  <text x="66" y="489" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#15202b">No</text>
+  <text x="340" y="489" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#15202b">Yes</text>
+  <text x="614" y="489" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#15202b">Markdown (.md)</text>
+
+  <rect x="28" y="536" width="1124" height="210" rx="14" fill="#ffffff" stroke="#dce3eb"/>
+  <text x="56" y="582" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#15202b">Preview: 10 of 84 matches</text>
+  <text x="56" y="618" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#15202b">### Match 1</text>
+  <text x="56" y="646" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#15202b">Mara paused beneath the </text>
+  <rect x="265" y="631" width="92" height="20" rx="3" fill="#0f766e"/>
+  <text x="270" y="646" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#ffffff">silver gate</text>
+  <text x="364" y="646" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#15202b">, listening for the harbor bells.</text>
+  <text x="56" y="674" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#15202b">The margin note reads </text>
+  <rect x="244" y="659" width="72" height="20" rx="3" fill="#0f766e"/>
+  <text x="249" y="674" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#ffffff">#harbor</text>
+  <text x="322" y="674" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#15202b"> and points to a later reconciliation scene.</text>
+
+  <rect x="38" y="786" width="168" height="44" fill="#f1f5f9" stroke="#dce3eb"/>
+  <text x="122" y="814" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b" text-anchor="middle">Show preview</text>
+  <rect x="218" y="786" width="136" height="44" fill="#f1f5f9" stroke="#dce3eb"/>
+  <text x="286" y="814" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b" text-anchor="middle">More matches</text>
+  <rect x="366" y="786" width="128" height="44" fill="#f1f5f9" stroke="#dce3eb"/>
+  <text x="430" y="814" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#15202b" text-anchor="middle">All matches</text>
+  <rect x="912" y="784" width="220" height="46" fill="#0f766e"/>
+  <text x="1022" y="813" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle">Extract and save</text>
+</svg>

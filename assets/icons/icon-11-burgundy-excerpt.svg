@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Document Context Extractor app icon">
+  <rect width="256" height="256" rx="54" fill="#2c1820"/>
+  <rect x="58" y="40" width="140" height="176" rx="20" fill="#fffafa" stroke="#ead1d7" stroke-width="8"/>
+  <path d="M84 80h88M84 108h62M84 160h72M84 188h50" fill="none" stroke="#2c1820" stroke-width="11" stroke-linecap="round"/>
+  <rect x="76" y="124" width="104" height="24" rx="12" fill="#982447"/>
+  <path d="M96 136h64" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M58 136H36M220 136h-22" fill="none" stroke="#982447" stroke-width="12" stroke-linecap="round"/>
+</svg>

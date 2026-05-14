@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Violet scope app icon">
+  <rect width="256" height="256" rx="58" fill="#12101c"/>
+  <circle cx="128" cy="128" r="78" fill="#1f1b2e" stroke="#4c4365" stroke-width="10"/>
+  <path d="M92 100h72M92 128h48M92 156h64" fill="none" stroke="#f4f0ff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M128 54v28M128 174v28M54 128h28M174 128h28" fill="none" stroke="#8b5cf6" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="10" fill="#8b5cf6"/>
+</svg>

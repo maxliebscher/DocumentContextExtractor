@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Document spark app icon">
+  <rect width="256" height="256" rx="54" fill="#f6f8fb"/>
+  <rect x="64" y="42" width="128" height="172" rx="22" fill="#ffffff" stroke="#dce3eb" stroke-width="8"/>
+  <path d="M92 88h72M92 118h50M92 176h56" fill="none" stroke="#15202b" stroke-width="10" stroke-linecap="round"/>
+  <path d="M172 112l8 18 18 8-18 8-8 18-8-18-18-8 18-8z" fill="#0f766e"/>
+  <path d="M72 154h112" fill="none" stroke="#0f766e" stroke-width="18" stroke-linecap="round" opacity=".22"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Document brackets app icon">
+  <rect width="256" height="256" rx="52" fill="#f6f8fb"/>
+  <path d="M82 48h74l36 36v124H82z" fill="#ffffff" stroke="#dce3eb" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M156 48v40h36" fill="none" stroke="#dce3eb" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M52 92c-16 0-24 8-24 24v24c0 16 8 24 24 24M204 92c16 0 24 8 24 24v24c0 16-8 24-24 24" fill="none" stroke="#0f766e" stroke-width="14" stroke-linecap="round"/>
+  <path d="M102 112h62M102 140h42M102 168h58" fill="none" stroke="#15202b" stroke-width="10" stroke-linecap="round"/>
+</svg>

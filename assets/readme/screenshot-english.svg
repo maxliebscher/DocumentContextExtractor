@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="850" viewBox="0 0 1180 850" role="img" aria-label="Document Context Extractor English screenshot">
+  <rect width="1180" height="850" rx="10" fill="#faf5f6"/>
+  <rect x="28" y="28" width="1124" height="110" rx="14" fill="#ffffff" stroke="#eedade"/>
+  <text x="56" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700" fill="#2c1820">Document Context Extractor</text>
+  <text x="56" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#755760">Find keyword or regex matches in local documents and export clean context excerpts.</text>
+  <rect x="836" y="52" width="160" height="28" fill="#fffafb" stroke="#d9c8cc"/>
+  <text x="846" y="71" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#2c1820">Calm Burgundy</text>
+  <rect x="1010" y="52" width="112" height="28" fill="#fffafb" stroke="#d9c8cc"/>
+  <text x="1020" y="71" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#2c1820">English</text>
+
+  <rect x="28" y="156" width="1124" height="74" rx="14" fill="#ffffff" stroke="#eedade"/>
+  <text x="56" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820">Source file</text>
+  <rect x="142" y="178" width="838" height="34" fill="#fffdfd" stroke="#d9c8cc"/>
+  <text x="154" y="200" font-family="Cascadia Mono, Consolas, monospace" font-size="13" fill="#2c1820">C:\Documents\ProjectNotes\planning-notes.docx</text>
+  <rect x="996" y="174" width="128" height="42" fill="#fff7f8" stroke="#ead1d7"/>
+  <text x="1038" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820" text-anchor="middle">Browse</text>
+
+  <rect x="28" y="248" width="1124" height="270" rx="14" fill="#ffffff" stroke="#eedade"/>
+  <text x="56" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820">Keyword(s), regex supported</text>
+  <rect x="56" y="304" width="1068" height="34" fill="#fffdfd" stroke="#ead1d7"/>
+  <text x="68" y="326" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820">deadline|contract</text>
+
+  <text x="56" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820">Smart context</text>
+  <text x="330" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820">Case sensitive</text>
+  <text x="604" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820">Min words</text>
+  <text x="878" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820">Max words</text>
+  <rect x="56" y="392" width="250" height="32" fill="#fffdfd" stroke="#d9c8cc"/>
+  <rect x="330" y="392" width="250" height="32" fill="#fffdfd" stroke="#d9c8cc"/>
+  <rect x="604" y="392" width="250" height="32" fill="#fffdfd" stroke="#d9c8cc"/>
+  <rect x="878" y="392" width="246" height="32" fill="#fffdfd" stroke="#d9c8cc"/>
+  <text x="66" y="413" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#2c1820">On (stop at blank/#)</text>
+  <text x="340" y="413" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#2c1820">No</text>
+  <text x="614" y="413" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#2c1820">5</text>
+  <text x="888" y="413" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#2c1820">150</text>
+
+  <text x="56" y="454" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820">Ignore length</text>
+  <text x="330" y="454" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820">Highlight matches</text>
+  <text x="604" y="454" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820">Export format</text>
+  <rect x="56" y="468" width="250" height="32" fill="#fffdfd" stroke="#d9c8cc"/>
+  <rect x="330" y="468" width="250" height="32" fill="#fffdfd" stroke="#d9c8cc"/>
+  <rect x="604" y="468" width="250" height="32" fill="#fffdfd" stroke="#d9c8cc"/>
+  <text x="66" y="489" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#2c1820">No</text>
+  <text x="340" y="489" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#2c1820">Yes</text>
+  <text x="614" y="489" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#2c1820">DOCX (.docx)</text>
+
+  <rect x="28" y="536" width="1124" height="210" rx="14" fill="#ffffff" stroke="#eedade"/>
+  <text x="56" y="582" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#2c1820">Preview: 3 of 3 matches</text>
+  <text x="56" y="618" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#2c1820">### Match 1</text>
+  <text x="56" y="646" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#2c1820">The team reviewed the draft </text>
+  <rect x="296" y="631" width="68" height="20" rx="3" fill="#7d1d3a"/>
+  <text x="300" y="646" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#ffffff">contract</text>
+  <text x="370" y="646" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#2c1820"> and agreed on the next milestone.</text>
+  <text x="56" y="674" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#2c1820">The final </text>
+  <rect x="142" y="659" width="68" height="20" rx="3" fill="#7d1d3a"/>
+  <text x="146" y="674" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#ffffff">deadline</text>
+  <text x="216" y="674" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#2c1820"> is tracked in the planning notes.</text>
+
+  <rect x="38" y="786" width="168" height="44" fill="#fff7f8" stroke="#ead1d7"/>
+  <text x="122" y="814" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820" text-anchor="middle">Show preview</text>
+  <rect x="218" y="786" width="136" height="44" fill="#fff7f8" stroke="#ead1d7"/>
+  <text x="286" y="814" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820" text-anchor="middle">More matches</text>
+  <rect x="366" y="786" width="128" height="44" fill="#fff7f8" stroke="#ead1d7"/>
+  <text x="430" y="814" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#2c1820" text-anchor="middle">All matches</text>
+  <rect x="912" y="784" width="220" height="46" fill="#88233f"/>
+  <text x="1022" y="813" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle">Extract and save</text>
+</svg>

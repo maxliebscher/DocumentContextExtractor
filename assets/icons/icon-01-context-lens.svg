@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Context lens app icon">
+  <rect width="256" height="256" rx="56" fill="#fbf4f5"/>
+  <rect x="58" y="44" width="112" height="144" rx="18" fill="#ffffff" stroke="#ead1d7" stroke-width="8"/>
+  <path d="M84 82h58M84 110h46M84 138h36" fill="none" stroke="#7f1d3a" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="154" cy="150" r="40" fill="none" stroke="#8b5cf6" stroke-width="16"/>
+  <path d="M184 180l34 34" fill="none" stroke="#8b5cf6" stroke-width="18" stroke-linecap="round"/>
+  <path d="M58 204h112" fill="none" stroke="#7f1d3a" stroke-width="10" stroke-linecap="round" opacity=".35"/>
+</svg>
