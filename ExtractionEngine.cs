@@ -53,46 +53,70 @@ public static class ExtractionEngine
                 continue;
             }
 
-            var start = Math.Max(0, index - 1);
-            var end = Math.Min(paragraphs.Count - 1, index + 1);
-
-            for (var i = start - 1; i >= 0; i--)
+            var blockIndexes = new List<int>();
+            if (options.SmartFilter)
             {
-                var txt = paragraphs[i].Trim();
-                if (txt.Length == 0 || txt.StartsWith("#", StringComparison.Ordinal))
+                var beforeIndexes = new List<int>();
+                for (var i = index - 1; i >= 0; i--)
                 {
-                    break;
+                    if (usedIndexes.Contains(i))
+                    {
+                        break;
+                    }
+
+                    var txt = paragraphs[i].Trim();
+                    if (txt.Length == 0 || txt.StartsWith("#", StringComparison.Ordinal))
+                    {
+                        break;
+                    }
+
+                    if (!options.IgnoreLength && CountWords(txt) < options.MinWords)
+                    {
+                        continue;
+                    }
+
+                    beforeIndexes.Add(i);
                 }
 
-                if (options.SmartFilter && !options.IgnoreLength && CountWords(txt) < options.MinWords)
-                {
-                    continue;
-                }
+                beforeIndexes.Reverse();
+                blockIndexes.AddRange(beforeIndexes);
+                blockIndexes.Add(index);
 
-                start = i;
+                for (var i = index + 1; i < paragraphs.Count; i++)
+                {
+                    var txt = paragraphs[i].Trim();
+                    if (txt.Length == 0 || txt.StartsWith("#", StringComparison.Ordinal))
+                    {
+                        break;
+                    }
+
+                    if (!options.IgnoreLength &&
+                        CountWords(txt) > options.MaxWords &&
+                        !keywordPattern.IsMatch(txt))
+                    {
+                        break;
+                    }
+
+                    blockIndexes.Add(i);
+                }
+            }
+            else
+            {
+                var start = Math.Max(0, index - 1);
+                var end = Math.Min(paragraphs.Count - 1, index + 1);
+                for (var i = start; i <= end; i++)
+                {
+                    if (i != index && usedIndexes.Contains(i))
+                    {
+                        continue;
+                    }
+
+                    blockIndexes.Add(i);
+                }
             }
 
-            for (var i = end + 1; i < paragraphs.Count; i++)
-            {
-                var txt = paragraphs[i].Trim();
-                if (txt.Length == 0 || txt.StartsWith("#", StringComparison.Ordinal))
-                {
-                    break;
-                }
-
-                if (options.SmartFilter &&
-                    !options.IgnoreLength &&
-                    CountWords(txt) > options.MaxWords &&
-                    !keywordPattern.IsMatch(txt))
-                {
-                    break;
-                }
-
-                end = i;
-            }
-
-            var blockLines = new List<string>();
-            for (var i = start; i <= end; i++)
+            var blockLines = new List<string>(blockIndexes.Count);
+            foreach (var i in blockIndexes)
             {
                 blockLines.Add(paragraphs[i]);
                 usedIndexes.Add(i);

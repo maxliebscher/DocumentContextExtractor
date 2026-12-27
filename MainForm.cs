@@ -361,12 +361,7 @@ public sealed class MainForm : Form
 
     private Panel CreateSurface()
     {
-        var panel = new Panel
-        {
-            Dock = DockStyle.Fill,
-            AutoSize = true
-        };
-        panel = new CardPanel
+        var panel = new CardPanel
         {
             Dock = DockStyle.Fill,
             AutoSize = true,
@@ -942,13 +937,21 @@ public sealed class MainForm : Form
             }
 
             using var path = RoundedRect(new Rectangle(0, 0, Width, Height), BorderRadius);
+            var oldRegion = Region;
             Region = new Region(path);
+            oldRegion?.Dispose();
         }
 
         private static GraphicsPath RoundedRect(Rectangle bounds, int radius)
         {
-            var diameter = radius * 2;
+            var diameter = Math.Min(radius * 2, Math.Min(bounds.Width, bounds.Height));
             var path = new GraphicsPath();
+            if (diameter <= 0)
+            {
+                path.AddRectangle(bounds);
+                return path;
+            }
+
             path.AddArc(bounds.Left, bounds.Top, diameter, diameter, 180, 90);
             path.AddArc(bounds.Right - diameter, bounds.Top, diameter, diameter, 270, 90);
             path.AddArc(bounds.Right - diameter, bounds.Bottom - diameter, diameter, diameter, 0, 90);
