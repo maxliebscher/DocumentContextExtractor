@@ -1,5 +1,6 @@
 using System.IO.Compression;
 using System.Text;
+using System.Xml;
 using System.Xml.Linq;
 
 namespace DocumentContextExtractor;
@@ -80,15 +81,37 @@ public static class Exporter
 
     private static void WriteDocx(ExtractionResult result, string path)
     {
-        if (File.Exists(path))
-        {
-            File.Delete(path);
-        }
+        var documentXml = DocumentXml(result);
+        var directory = Path.GetDirectoryName(Path.GetFullPath(path)) ?? ".";
+        Directory.CreateDirectory(directory);
+        var tempPath = Path.Combine(directory, $".{Path.GetFileName(path)}.{Guid.NewGuid():N}.tmp");
 
-        using var archive = ZipFile.Open(path, ZipArchiveMode.Create);
-        WriteEntry(archive, "[Content_Types].xml", ContentTypesXml());
-        WriteEntry(archive, "_rels/.rels", PackageRelsXml());
-        WriteEntry(archive, "word/document.xml", DocumentXml(result));
+        try
+        {
+            using (var archive = ZipFile.Open(tempPath, ZipArchiveMode.Create))
+            {
+                WriteEntry(archive, "[Content_Types].xml", ContentTypesXml());
+                WriteEntry(archive, "_rels/.rels", PackageRelsXml());
+                WriteEntry(archive, "word/document.xml", documentXml);
+            }
+
+            File.Move(tempPath, path, overwrite: true);
+        }
+        catch
+        {
+            if (File.Exists(tempPath))
+            {
+                try
+                {
+                    File.Delete(tempPath);
+                }
+                catch
+                {
+                }
+            }
+
+            throw;
+        }
     }
 
     private static void WriteEntry(ZipArchive archive, string path, string content)
@@ -150,11 +173,44 @@ public static class Exporter
 
     private static XElement Paragraph(XNamespace w, string text, bool bold = false)
     {
+        var safeText = SanitizeXmlText(text);
         var runProperties = bold ? new XElement(w + "rPr", new XElement(w + "b")) : null;
         return new XElement(w + "p",
             new XElement(w + "r",
                 runProperties,
-                new XElement(w + "t", new XAttribute(XNamespace.Xml + "space", "preserve"), text)));
+                new XElement(w + "t", new XAttribute(XNamespace.Xml + "space", "preserve"), safeText)));
+    }
+
+    private static string SanitizeXmlText(string text)
+    {
+        if (string.IsNullOrEmpty(text))
+        {
+            return string.Empty;
+        }
+
+        var builder = new StringBuilder(text.Length);
+        for (var i = 0; i < text.Length; i++)
+        {
+            var ch = text[i];
+            if (char.IsHighSurrogate(ch))
+            {
+                if (i + 1 < text.Length && XmlConvert.IsXmlSurrogatePair(text[i + 1], ch))
+                {
+                    builder.Append(ch);
+                    builder.Append(text[i + 1]);
+                    i++;
+                }
+
+                continue;
+            }
+
+            if (XmlConvert.IsXmlChar(ch))
+            {
+                builder.Append(ch);
+            }
+        }
+
+        return builder.ToString();
     }
 
     private static IEnumerable<string> SplitBlockLines(string block)

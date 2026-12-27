@@ -156,6 +156,46 @@ public static class DocumentReader
             return slashIndex + 1;
         }
 
+        if (next == '*')
+        {
+            if (ignorableDestinationDepth == -1)
+            {
+                ignorableDestinationDepth = depth;
+            }
+
+            return slashIndex + 1;
+        }
+
+        if (next == '~')
+        {
+            if (ignorableDestinationDepth == -1)
+            {
+                result.Append('\u00A0');
+            }
+
+            return slashIndex + 1;
+        }
+
+        if (next == '_')
+        {
+            if (ignorableDestinationDepth == -1)
+            {
+                result.Append('-');
+            }
+
+            return slashIndex + 1;
+        }
+
+        if (next is '\r' or '\n')
+        {
+            if (ignorableDestinationDepth == -1)
+            {
+                result.AppendLine();
+            }
+
+            return slashIndex + 1;
+        }
+
         if (next == '\'')
         {
             if (slashIndex + 3 < rtf.Length &&
@@ -166,6 +206,11 @@ public static class DocumentReader
             }
 
             return Math.Min(slashIndex + 3, rtf.Length - 1);
+        }
+
+        if (!char.IsLetter(next))
+        {
+            return slashIndex + 1;
         }
 
         var index = slashIndex + 1;
@@ -195,11 +240,7 @@ public static class DocumentReader
             parameter = parsed * sign;
         }
 
-        if (word == "*")
-        {
-            ignorableDestinationDepth = depth;
-        }
-        else if (ignorableDestinationDepth == -1)
+        if (ignorableDestinationDepth == -1)
         {
             AppendRtfControlText(word, parameter, result);
         }
@@ -224,7 +265,16 @@ public static class DocumentReader
                 result.Append('\t');
                 break;
             case "u" when parameter.HasValue:
-                result.Append(char.ConvertFromUtf32(parameter.Value < 0 ? parameter.Value + 65536 : parameter.Value));
+                var codePoint = parameter.Value < 0 ? parameter.Value + 65536 : parameter.Value;
+                if (codePoint is >= 0 and <= 0xFFFF)
+                {
+                    result.Append((char)codePoint);
+                }
+                else if (codePoint is >= 0x10000 and <= 0x10FFFF)
+                {
+                    result.Append(char.ConvertFromUtf32(codePoint));
+                }
+
                 break;
         }
     }
